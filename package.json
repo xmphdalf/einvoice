@@ -1,0 +1,41 @@
+{
+  "name": "einvoice",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Turn PDF and image invoices into validated structured e-invoices (Peppol BIS Billing 3.0, PINT-AE).",
+  "license": "MIT",
+  "author": "Mihir Lathiya",
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "build": "pnpm -r run build",
+    "typecheck": "tsc -p tsconfig.json && pnpm -r run typecheck",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm test",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@commitlint/types": "^21.3.0",
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^22.20.8",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "globals": "^17.15.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.1",
+    "prettier": "^3.10.3",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.76.0",
+    "vitest": "^5.1.2"
+  }
+}
