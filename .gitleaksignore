@@ -1,0 +1,2 @@
+# Example Idempotency-Key UUID in RFC 0001, section 10.2. Not a secret.
+acd0ab1454ecb8315cdf65caa820b6b4d826d25d:docs/rfc/0001-einvoice-design.md:generic-api-key:856
