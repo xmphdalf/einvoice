@@ -1,0 +1,22 @@
+{
+  "name": "@einvoice/canonical",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Canonical invoice model: types, JSON Schema, decimal and currency helpers, migrations.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json"
+  }
+}

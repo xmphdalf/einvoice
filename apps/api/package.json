@@ -1,0 +1,29 @@
+{
+  "name": "@einvoice/api",
+  "version": "0.0.0",
+  "private": true,
+  "description": "HTTP API: uploads, versions, profiles, plug-in registry, mapping and export gate.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "node --conditions=source --watch src/server.ts",
+    "start": "node dist/server.js",
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@einvoice/canonical": "workspace:*",
+    "@einvoice/plugin-api": "workspace:*",
+    "fastify": "^5.12.10"
+  }
+}
